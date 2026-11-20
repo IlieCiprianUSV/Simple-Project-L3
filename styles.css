@@ -57,6 +57,15 @@ section {
 	border-radius: 5px;
 	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
+#despre {
+	background-color: #EDE6D6;
+	padding: 20px;
+	margin-top: 20px;
+	border-radius: 8px;
+}
+#despre h2{
+	color: #333;
+}
 
 h2 {
 	color: #35424a;
