@@ -1,30 +1,29 @@
-# Simple Webpage
+📸 Galerie Foto
+Proiect web realizat folosind HTML5 și CSS3, care include o secțiune de prezentare și o galerie foto cu design responsive.
 
-A clean and modern HTML/CSS webpage with a responsive design.
+📂 Structura proiectului
+index.html – structura paginii web.
+style.css – stilizarea paginii și a galeriei foto.
+imagini/ – directorul care conține imaginile galeriei.
+🚀 Tehnologii utilizate
+HTML5
+CSS3
+CSS Grid
+Media Queries
+✨ Funcționalități
+Secțiune de prezentare (#despre).
+Galerie foto (#galerie).
+Afișarea imaginilor într-un layout organizat.
+Design responsive.
+Adaptarea galeriei pentru ecrane mobile.
+📱 Design responsive
+Pentru ecranele cu lățimea de maximum 600px, imaginile sunt afișate într-o singură coloană, folosind Media Queries.
 
-## Features
+▶️ Cum se utilizează
+Descarcă sau clonează repository-ul.
+Deschide fișierul index.html într-un browser.
+Explorează secțiunile paginii și galeria foto.
+👨‍💻 Autor
+Proiect realizat în scop educațional, pentru exersarea limbajelor HTML5 și CSS3.
 
-- Responsive navigation header
-- Three main sections (Home, About, Contact)
-- Fixed footer
-- Modern styling with hover effects
-- Clean typography and layout
-
-## Files
-
-- `index.html` - Main HTML structure
-- `styles.css` - Stylesheet with all the styling
-
-## How to Use
-
-1. Open `index.html` in your web browser
-2. Navigate between sections using the header links
-
-## Technologies
-
-- HTML5
-- CSS3
-
----
-
-© 2025 My Simple Webpage
+Proiect Web – HTML & CSS
