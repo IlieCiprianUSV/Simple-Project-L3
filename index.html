@@ -19,7 +19,20 @@
             </ul>
         </nav>
     </header>
-
+    <section id="animals" class="animals-container">
+        <h2>🐱 Miau Miau & Hau Hau 🐶</h2>
+    
+        <div class="animal-buttons">
+            <button onclick="showAnimal('420')">🐱 Miau 420</button>
+            <button onclick="showAnimal('511')">🐱 Miau 511</button>
+            <button onclick="showAnimal('206')">🐱 Miau 206</button>
+            <button onclick="showAnimal('dog405')">🐶 Hau Hau 405</button>
+        </div>
+    
+        <div id="animal-result" class="animal-result">
+            <p>Alege un buton ca să vezi poza! 😸</p>
+        </div>
+    </section>
     <main>
         <section id="home">
             <h2>Home</h2>
@@ -241,6 +254,22 @@ ${aqiLevels[current.european_aqi] || current.european_aqi}</p>
 ${error.message}</p>`;
             }
         }
+        function showAnimal(code) {
+    const resultDiv = document.getElementById('animal-result');
+
+    let imageUrl;
+
+    if (code === 'dog405') {
+        imageUrl = 'https://http.dog/405';
+    } else {
+        imageUrl = `https://http.cat/${code}`;
+    }
+
+    resultDiv.innerHTML = `
+        <h3>${code === 'dog405' ? '🐶 Hau Hau!' : '🐱 Miau Miau!'}</h3>
+        <img src="${imageUrl}" alt="Animal ${code}">
+    `;
+}
     </script>
 
 </body>
